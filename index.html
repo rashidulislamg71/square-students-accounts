@@ -12,7 +12,7 @@
     <section class="student_info">
       <div class="student_name">
         <h2>Md. Nur Islam Ashik Babu</h2>
-          <p class="semester">Semester: 5th</p>
+        <p class="semester">Semester: 5th</p>
       </div>
 
       <!-- student academy info  -->
@@ -189,10 +189,19 @@
 
     <!-- pay information form   -->
     <section id="pay_info_form">
-      <h2 class="pay_form_name">Md. Nur Islam Ashik Babu</h2>
+      <div class="student_pay_info flex">
+        <div class="">
+          <h3 class="pay_form_name">Md. Nur Islam Ashik Babu</h3>
+          <h4>Semester: 5th</h4>
+          <h4>Roll: 81 64 83</h4>
+          <h4>Session: 2023-24</h4>
+        </div>
+        <div>
+          <h4>Date: 10-02-2025</h4>
+        </div>
+      </div>
       <form class="pay_form flex" action="">
-        <label for="semester-fee">Semester Fee</label>
-        <input type="text" placeholder="Pay Amount " />
+        
 
         <label for="semester-fee">Semester Fee</label>
         <input type="text" placeholder="Pay Semester Amount " />
@@ -212,9 +221,17 @@
         <label for="semester-fee">Others Fee</label>
         <input type="text" placeholder="Pay Others Amount " />
 
-        <label for="semester-fee">Note</label>
-        <input type="" placeholder="Pay Others Amount " />
+        <label>Note</label>
+        <textarea
+          name="note"
+          rows="4"
+          cols="50"
+          id="note"
+          placeholder="Enter any additional notes here"
+        ></textarea>
+
       </form>
+      <button class="submit_btn">Submit</button>
     </section>
   </body>
 </html>
